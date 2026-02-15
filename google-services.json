@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "390130742615",
+    "project_id": "alerteco-2a266",
+    "storage_bucket": "alerteco-2a266.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390130742615:android:0941c54251afb0f1043a12",
+        "android_client_info": {
+          "package_name": "yapi.jeannoel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjn05NYxAbctZVygbnU4Bf07Haw6ipVlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
